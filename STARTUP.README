@@ -1,0 +1,18 @@
+Tables to Consider
+---------------
+
+1. Recorders
+2. Customer Seat Recorder
+3. Branch Shapes
+4. Customer Seats
+5. Customer
+6. Convo Parts
+7. Conversations
+
+
+WS Checks
+---------------
+
+1. Check if Raspberry Pi is connected to the network.
+2. Verify that all required services are running.
+3. Ensure database connections are active.
